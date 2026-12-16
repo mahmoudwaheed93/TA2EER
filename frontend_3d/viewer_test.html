@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Exercise Avatar Viewer — Smoke Test</title>
+  <style>
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #0f172a; color: #f8fafc; overflow: hidden; }
+    #controls {
+      position: absolute; top: 14px; left: 14px; z-index: 10;
+      background: rgba(15, 23, 42, 0.88); border: 1px solid #334155;
+      border-radius: 10px; padding: 12px 14px; width: 290px;
+      backdrop-filter: blur(8px);
+    }
+    h2 { margin: 0 0 10px 0; font-size: 15px; color: #38bdf8; }
+    label { display: block; font-size: 12px; color: #cbd5e1; margin-top: 8px; }
+    select, input[type="range"], button { width: 100%; margin-top: 4px; padding: 6px; border-radius: 6px; border: 1px solid #475569; background: #1e293b; color: #f8fafc; }
+    .row { display: flex; gap: 8px; margin-top: 10px; }
+    button { cursor: pointer; font-weight: 600; background: #2563eb; border-color: #2563eb; }
+    button.secondary { background: #334155; border-color: #475569; }
+    #status { margin-top: 8px; font-size: 11.5px; color: #94a3b8; }
+    #canvas-wrap { width: 100vw; height: 100vh; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/addons/": "/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="controls">
+    <h2>3D Exercise Avatar Viewer</h2>
+    <label for="exerciseSelect">Select Exercise (24 GLB Models)</label>
+    <select id="exerciseSelect"></select>
+    <label for="speedRange">Playback Speed: <span id="speedVal">1.0x</span></label>
+    <input id="speedRange" type="range" min="0.25" max="2.0" step="0.25" value="1.0" />
+    <div class="row">
+      <button id="playPauseBtn">Pause</button>
+      <button id="resetCamBtn" class="secondary">Reset 360°</button>
+    </div>
+    <div id="status">Loading 3D engine...</div>
+  </div>
+  <div id="canvas-wrap"></div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+    const MODELS = [
+      'squat.glb', 'sumo_squat.glb', 'lunge.glb', 'reverse_lunge.glb',
+      'romanian_deadlift.glb', 'deadlift.glb', 'push_up.glb', 'bent_over_row.glb',
+      'bicep_curl.glb', 'hammer_curl.glb', 'dumbbell_shoulder_press.glb',
+      'overhead_press.glb', 'overhead_tricep_extension.glb', 'calf_raise.glb',
+      'glute_bridge.glb', 'plank.glb', 'wall_sit.glb', 'crunch.glb',
+      'front_raise.glb', 'lateral_raise.glb', 'good_morning.glb',
+      'superman.glb', 'high_knees.glb', 'jumping_jack.glb'
+    ];
+
+    const select = document.getElementById('exerciseSelect');
+    const speedRange = document.getElementById('speedRange');
+    const speedVal = document.getElementById('speedVal');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const resetCamBtn = document.getElementById('resetCamBtn');
+    const statusEl = document.getElementById('status');
+
+    MODELS.forEach((m) => {
+      const opt = document.createElement('option');
+      opt.value = m;
+      opt.textContent = m.replace('.glb', '').replaceAll('_', ' ').toUpperCase();
+      select.appendChild(opt);
+    });
+
+    const container = document.getElementById('canvas-wrap');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0f172a);
+
+    const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.set(2.2, 1.8, 3.2);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.target.set(0, 0.9, 0);
+
+    scene.add(new THREE.AmbientLight(0xffffff, 1.1));
+    const dirLight = new THREE.DirectionalLight(0xffffff, 1.6);
+    dirLight.position.set(3, 5, 4);
+    scene.add(dirLight);
+    scene.add(new THREE.GridHelper(6, 12, 0x334155, 0x1e293b));
+
+    const loader = new GLTFLoader();
+    let currentModel = null;
+    let mixer = null;
+    let paused = false;
+    const clock = new THREE.Clock();
+
+    function loadExercise(filename) {
+      statusEl.textContent = `Loading ${filename}...`;
+      loader.load(
+        `/models_glb/pack/models/${filename}`,
+        (gltf) => {
+          if (currentModel) scene.remove(currentModel);
+          currentModel = gltf.scene;
+          scene.add(currentModel);
+          mixer = new THREE.AnimationMixer(currentModel);
+          if (gltf.animations.length > 0) {
+            const action = mixer.clipAction(gltf.animations[0]);
+            action.play();
+          }
+          statusEl.textContent = `Ready: ${filename} (${gltf.animations.length} animation clip). Drag to rotate 360°.`;
+        },
+        undefined,
+        (err) => {
+          statusEl.textContent = `Error loading ${filename}: ${err.message}`;
+        }
+      );
+    }
+
+    select.addEventListener('change', (e) => loadExercise(e.target.value));
+    speedRange.addEventListener('input', (e) => {
+      const s = parseFloat(e.target.value);
+      speedVal.textContent = `${s.toFixed(2)}x`;
+      if (mixer) mixer.timeScale = s;
+    });
+    playPauseBtn.addEventListener('click', () => {
+      paused = !paused;
+      playPauseBtn.textContent = paused ? 'Resume' : 'Pause';
+    });
+    resetCamBtn.addEventListener('click', () => {
+      camera.position.set(2.2, 1.8, 3.2);
+      controls.target.set(0, 0.9, 0);
+      controls.update();
+    });
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = clock.getDelta();
+      if (mixer && !paused) {
+        mixer.timeScale = parseFloat(speedRange.value);
+        mixer.update(dt);
+      }
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    loadExercise(MODELS[0]);
+    animate();
+  </script>
+</body>
+</html>

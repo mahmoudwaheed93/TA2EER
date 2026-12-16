@@ -1,0 +1,323 @@
+{
+  "id": "overhead_tricep_extension",
+  "name": "Overhead Tricep Extension",
+  "equipment": "Dumbbell",
+  "difficulty": "Intermediate",
+  "prop": {
+    "type": "dumbbell",
+    "hold": "both",
+    "axis": [
+      0,
+      0,
+      1
+    ]
+  },
+  "primary": [
+    "Triceps"
+  ],
+  "secondary": [
+    "Shoulders"
+  ],
+  "steps": [
+    "Hold one dumbbell overhead with both hands.",
+    "Lower it behind the head by bending the elbows.",
+    "Keep the elbows tight and pointing forward.",
+    "Extend the arms back to lockout."
+  ],
+  "fps": 30,
+  "duration": 2.6,
+  "keyframes": [
+    {
+      "t": 0.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.1,
+            0.06,
+            0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.06,
+            0.8,
+            -0.6
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.36,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.1,
+            0.02,
+            0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.08,
+            0.05,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.46,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.1,
+            0.02,
+            0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.08,
+            0.05,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "t": 1.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.1,
+            0.06,
+            0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.06,
+            0.8,
+            -0.6
+          ]
+        }
+      }
+    }
+  ]
+}

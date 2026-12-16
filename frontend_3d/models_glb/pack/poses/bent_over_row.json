@@ -1,0 +1,318 @@
+{
+  "id": "bent_over_row",
+  "name": "Bent-Over Row",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "prop": {
+    "type": "barbell"
+  },
+  "primary": [
+    "Back"
+  ],
+  "secondary": [
+    "Biceps",
+    "Forearms"
+  ],
+  "steps": [
+    "Hinge to ~45\u00b0 with a flat back, bar hanging at arm's length.",
+    "Pull the bar to the lower ribs, elbows driving back.",
+    "Squeeze the shoulder blades together at the top.",
+    "Lower with control without losing the hinge."
+  ],
+  "fps": 30,
+  "duration": 2.6,
+  "keyframes": [
+    {
+      "t": 0.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.12,
+            -0.06
+          ]
+        },
+        "spine": {
+          "rot": [
+            38,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            18,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -14,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            16,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.15,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.15,
+            -0.99
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.36,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.12,
+            -0.06
+          ]
+        },
+        "spine": {
+          "rot": [
+            38,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            18,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -14,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            16,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.05,
+            0.45,
+            -0.89
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.05,
+            -0.55,
+            0.83
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.46,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.12,
+            -0.06
+          ]
+        },
+        "spine": {
+          "rot": [
+            38,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            18,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -14,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            16,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.05,
+            0.45,
+            -0.89
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.05,
+            -0.55,
+            0.83
+          ]
+        }
+      }
+    },
+    {
+      "t": 1.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.12,
+            -0.06
+          ]
+        },
+        "spine": {
+          "rot": [
+            38,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            18,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -14,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            16,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.15,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.15,
+            -0.99
+          ]
+        }
+      }
+    }
+  ]
+}

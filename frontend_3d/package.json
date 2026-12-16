@@ -1,0 +1,11 @@
+{
+  "name": "sport-gym-ai-frontend-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D Exercise Avatar (Three.js) and Real-Time Pose Estimation (@mediapipe/tasks-vision)",
+  "type": "module",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "latest",
+    "three": "latest"
+  }
+}

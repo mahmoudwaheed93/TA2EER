@@ -1,0 +1,62 @@
+{
+  "lite": {
+    "detected": 10,
+    "total_images": 10,
+    "avg_latency_ms": 55.64,
+    "estimated_cpu_fps": 18.0,
+    "angles_deg": {
+      "squat_start": 178.1,
+      "squat_bottom": 142.2,
+      "curl_start": 168.4,
+      "curl_top": 4.7,
+      "pushup_top": 177.0,
+      "pushup_bottom": 47.0,
+      "lunge_start": 163.7,
+      "lunge_bottom": 67.8,
+      "press_start": 28.6,
+      "press_top": 169.7
+    }
+  },
+  "full": {
+    "detected": 10,
+    "total_images": 10,
+    "avg_latency_ms": 32.42,
+    "estimated_cpu_fps": 30.8,
+    "angles_deg": {
+      "squat_start": 179.3,
+      "squat_bottom": 147.8,
+      "curl_start": 170.0,
+      "curl_top": 2.8,
+      "pushup_top": 175.4,
+      "pushup_bottom": 71.8,
+      "lunge_start": 166.1,
+      "lunge_bottom": 64.7,
+      "press_start": 30.8,
+      "press_top": 171.4
+    }
+  },
+  "rom_fsm_tests": {
+    "squat": {
+      "counted": 3,
+      "rejected": 2,
+      "events": [
+        "REP #1 COUNTED (peak ROM=88.0 deg)",
+        "INCOMPLETE REP REJECTED (stopped at 125.0 deg > target 95.0 deg)",
+        "REP #2 COUNTED (peak ROM=92.0 deg)",
+        "INCOMPLETE REP REJECTED (stopped at 122.0 deg > target 95.0 deg)",
+        "REP #3 COUNTED (peak ROM=85.0 deg)"
+      ]
+    },
+    "curl": {
+      "counted": 3,
+      "rejected": 2,
+      "events": [
+        "REP #1 COUNTED (peak ROM=38.0 deg)",
+        "INCOMPLETE REP REJECTED (stopped at 82.0 deg > target 45.0 deg)",
+        "REP #2 COUNTED (peak ROM=42.0 deg)",
+        "INCOMPLETE REP REJECTED (stopped at 78.0 deg > target 45.0 deg)",
+        "REP #3 COUNTED (peak ROM=35.0 deg)"
+      ]
+    }
+  }
+}

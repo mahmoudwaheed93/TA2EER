@@ -1,0 +1,315 @@
+{
+  "id": "glute_bridge",
+  "name": "Glute Bridge",
+  "equipment": "None",
+  "difficulty": "Beginner",
+  "primary": [
+    "Glutes"
+  ],
+  "secondary": [
+    "Hamstrings",
+    "Core"
+  ],
+  "steps": [
+    "Lie on your back, knees bent, feet flat near the hips.",
+    "Drive through the heels to lift the hips.",
+    "Squeeze the glutes at the top; body straight from knees to shoulders.",
+    "Lower with control."
+  ],
+  "fps": 30,
+  "duration": 2.6,
+  "keyframes": [
+    {
+      "t": 0.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            -90,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            -0.808
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -46,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            100,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            21,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "rot": [
+            0,
+            0,
+            55
+          ]
+        },
+        "forearm.*": {
+          "rot": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.36,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            -115,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            -0.608
+          ]
+        },
+        "spine": {
+          "rot": [
+            -10,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            -6,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            12,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            3,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            92,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            6,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "rot": [
+            0,
+            0,
+            55
+          ]
+        },
+        "forearm.*": {
+          "rot": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.46,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            -115,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            -0.608
+          ]
+        },
+        "spine": {
+          "rot": [
+            -10,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            -6,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            12,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            3,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            92,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            6,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "rot": [
+            0,
+            0,
+            55
+          ]
+        },
+        "forearm.*": {
+          "rot": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "t": 1.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            -90,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            -0.808
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -46,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            100,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            21,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "rot": [
+            0,
+            0,
+            55
+          ]
+        },
+        "forearm.*": {
+          "rot": [
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "version": "1.0.0",
+  "mirwald_phv_guardrails": {
+    "Pre-PHV": {
+      "offset_rule": "offset < -1.0 and age < 20",
+      "max_rpe_cap": 7.0,
+      "axial_load_restricted": true,
+      "max_1rm_pct": 65,
+      "allowed_levels": ["beginner", "intermediate"],
+      "blocked_categories": ["olympic"],
+      "required_exercise_tags": ["no_axial_load"],
+      "rep_range_floor": 8,
+      "progression_pct_cap": 2.5,
+      "en_guidance": "Pre-PHV youth athlete: prioritize movement mechanics, bodyweight mastery, coordination, and neuromuscular control. Avoid maximal barbell axial spinal loading and Olympic lifts; cap RPE at 7.0.",
+      "ar_guidance": "رياضي في مرحلة ما قبل ذروة النمو (Pre-PHV): ركّز على إتقان المهارة الحركية والتوازن والتحكم العصبي العضلي، وتجنب الأحمال المحورية الثقيلة على العمود الفقري أو الرفعات الأولمبية مع سقف شدة RPE 7.0."
+    },
+    "Circa-PHV": {
+      "offset_rule": "-1.0 <= offset <= 1.0 and age < 20",
+      "max_rpe_cap": 8.0,
+      "axial_load_restricted": true,
+      "max_1rm_pct": 75,
+      "allowed_levels": ["beginner", "intermediate"],
+      "blocked_categories": ["olympic"],
+      "required_exercise_tags": ["no_axial_load"],
+      "rep_range_floor": 6,
+      "progression_pct_cap": 2.5,
+      "en_guidance": "Circa-PHV rapid growth spurt: tendons and growth plates are vulnerable to traction apophysitis (e.g., Osgood-Schlatter). Restrict heavy axial spinal compression, prioritize eccentric control and flexibility, and cap RPE at 8.0.",
+      "ar_guidance": "رياضي في ذروة طفرة النمو (Circa-PHV): تكون الأوتار وصفائح النمو أكثر حساسية للإجهاد. قلل التحميل المحوري الثقيل، وركز على المرونة والتحكم الحركي مع سقف شدة RPE 8.0."
+    },
+    "Post-PHV": {
+      "offset_rule": "offset > 1.0 or age >= 20",
+      "max_rpe_cap": 10.0,
+      "axial_load_restricted": false,
+      "max_1rm_pct": 100,
+      "allowed_levels": ["beginner", "intermediate", "advanced"],
+      "blocked_categories": [],
+      "required_exercise_tags": [],
+      "rep_range_floor": 1,
+      "progression_pct_cap": 5.0,
+      "en_guidance": "Post-PHV mature athlete: cleared for full progressive overload, compound barbell training, and sport-specific power/plyometric progression according to experience tier and readiness.",
+      "ar_guidance": "رياضي بعد مرحلة البلوغ الحركي (Post-PHV): مؤهل للتدرج الكامل في الأحمال المركبة وتمارين القوة والقدرة الانفجارية وفق مستوى الخبرة وجاهزية الاستشفاء."
+    }
+  },
+  "acwr_and_fatigue_guardrails": {
+    "acwr_danger_threshold": 1.5,
+    "acwr_caution_threshold": 1.3,
+    "acwr_underload_threshold": 0.8,
+    "readiness_deload_threshold": 45.0,
+    "readiness_caution_threshold": 65.0,
+    "readiness_progress_threshold": 80.0,
+    "deload_load_delta_pct": -10.0,
+    "caution_load_delta_pct": -5.0,
+    "steady_progress_delta_pct": 2.5,
+    "progress_delta_pct": 5.0,
+    "high_risk_tier_volume_multiplier": 0.75,
+    "danger_blocked_categories": ["plyometrics", "olympic"],
+    "en_note": "If ACWR > 1.5 or Readiness < 45, mandate deload (-10% load) and suspend plyometrics/maximal lifts.",
+    "ar_note": "عند ارتفاع نسبة الحمل الحاد إلى المزمن ACWR عن 1.5 أو انخفاض الجاهزية عن 45، يجب تفعيل أسبوع تخفيف (Deload) بخفض الحمل 10% وإيقاف البلايومترك والأوزان القصوى."
+  },
+  "contraindication_rules": {
+    "axial_load": {
+      "required_safety_tag": "no_axial_load",
+      "blocked_keywords": ["barbell squat", "back squat", "front squat", "deadlift", "good morning", "overhead press", "military press", "push press", "snatch", "clean", "jerk", "rack pull", "standing calf"],
+      "caution_muscles": ["erector_spinae", "quadriceps", "trapezius"],
+      "prehab_muscles": ["rectus_abdominis", "transverse_abdominis", "gluteus_medius"],
+      "aliases": ["axial", "spinal_compression", "growth_plate"],
+      "en_note": "Avoid vertical spinal compression and heavy axial barbell loading; prefer supported machines, unilateral dumbbells, and core stabilization.",
+      "ar_note": "تجنب الضغط المحوري على العمود الفقري والأحمال الثقيلة بالبار فوق الكتفين، واستبدلها بتمارين مدعومة بالماكينة أو الدامبل وتقوية الجذع."
+    },
+    "knee": {
+      "required_safety_tag": "knee_safe",
+      "blocked_keywords": ["squat", "lunge", "split squat", "step-up", "step up", "leg extension", "sissy", "pistol", "jump", "hop", "bound", "box jump", "burpee", "skater", "plyo", "sprint", "wall sit", "hack squat", "leg press", "kneeling"],
+      "caution_muscles": ["quadriceps", "gastrocnemius"],
+      "prehab_muscles": ["gluteus_medius", "gluteus_maximus", "hamstrings"],
+      "aliases": ["patellar", "acl", "mcl", "meniscus", "osgood_schlatter", "knee_pain"],
+      "en_note": "Avoid deep knee flexion under heavy load, plyometric landings, and patellar kneeling; emphasize glute-medius and posterior-chain hip-dominant prehab.",
+      "ar_note": "تجنب ثني الركبة العميق تحت حمل ثقيل والقفز والارتطام؛ وركّز على تقوية عضلات الألوية الوسطى والكبرى والعضلة الخلفية من مفصل الورك."
+    },
+    "shoulder": {
+      "required_safety_tag": "shoulder_safe",
+      "blocked_keywords": ["overhead", "shoulder press", "military press", "arnold", "behind neck", "behind the neck", "upright row", "dip", "dips", "handstand", "snatch", "jerk", "thruster", "pull-up", "pullup", "chin-up", "muscle-up", "lateral raise", "front raise", "fly", "flye", "pec deck", "bench press", "push-up", "push up", "pullover"],
+      "caution_muscles": ["anterior_deltoid", "lateral_deltoid", "supraspinatus", "pectoralis_major"],
+      "prehab_muscles": ["infraspinatus_teres_minor", "rhomboids", "serratus_anterior", "posterior_deltoid"],
+      "aliases": ["rotator_cuff", "impingement", "labrum", "ac_joint", "shoulder_pain"],
+      "en_note": "Avoid overhead pressing, wide-grip dips, behind-the-neck movements, and heavy horizontal pressing; prioritize scapular control and external rotation.",
+      "ar_note": "تجنب الدفع فوق الرأس والغطس والسحب خلف الرقبة؛ وركز على ثبات لوح الكتف وتقوية الكفة المدورة."
+    },
+    "lower_back": {
+      "required_safety_tag": "lower_back_safe",
+      "blocked_keywords": ["deadlift", "good morning", "back extension", "hyperextension", "superman", "bent-over", "bent over", "pendlay", "t-bar row", "barbell row", "squat", "clean", "snatch", "jerk", "kettlebell swing", "sit-up", "sit up", "leg raise", "v-up", "russian twist", "woodchop", "jefferson", "rack pull", "stiff-legged"],
+      "caution_muscles": ["erector_spinae", "quadratus_lumborum", "hamstrings"],
+      "prehab_muscles": ["transverse_abdominis", "gluteus_maximus", "gluteus_medius", "obliques"],
+      "aliases": ["lumbar", "back", "sciatica", "disc", "herniated_disc", "spondylolysis"],
+      "en_note": "Avoid unsupported spinal flexion/extension and heavy hinge loading; use chest-supported rows, glute bridges, and anti-rotation core stability.",
+      "ar_note": "تجنب التحميل غير المدعوم على أسفل الظهر والانحناء الحر بأوزان ثقيلة؛ واستخدم التجديف المدعوم بالصدر وجسر الألوية وتمارين ثبات الجذع."
+    },
+    "elbow": {
+      "required_safety_tag": "elbow_safe",
+      "blocked_keywords": ["skullcrusher", "skull crusher", "tricep extension", "triceps extension", "french press", "kickback", "dip", "dips", "pushdown", "preacher", "bicep curl", "hammer curl", "concentration curl", "ez-bar curl", "barbell curl", "chin-up", "pull-up", "push-up", "push up", "close-grip bench", "close grip bench", "wrist curl", "reverse curl"],
+      "caution_muscles": ["triceps_brachii", "biceps_brachii", "brachialis", "brachioradialis", "forearm_flexors", "forearm_extensors"],
+      "prehab_muscles": ["rhomboids", "posterior_deltoid", "serratus_anterior"],
+      "aliases": ["tennis_elbow", "golfer_elbow", "epicondylitis", "ulnar"],
+      "en_note": "Reduce repetitive elbow flexion/extension and heavy gripping torque; focus on scapular stability and lower-body/core conditioning.",
+      "ar_note": "قلل إجهاد مفصل المرفق في تمارين الترايسبس والبايسبس والقبضة الثقيلة، وركز على استقرار الكتف وتدريب الجزء السفلي والجذع."
+    },
+    "ankle": {
+      "required_safety_tag": "ankle_safe",
+      "blocked_keywords": ["jump", "hop", "bound", "skip", "sprint", "high knees", "jumping jack", "burpee", "calf raise", "donkey calf", "standing calf", "seated calf", "tibialis", "agility", "ladder", "shuttle", "box", "skater", "plyo", "running", "jog", "rope"],
+      "caution_muscles": ["gastrocnemius", "soleus", "tibialis_anterior"],
+      "prehab_muscles": ["gluteus_medius", "gluteus_maximus", "quadriceps"],
+      "aliases": ["achilles", "sprain", "plantar_fasciitis", "shin_splints", "ankle_sprain"],
+      "en_note": "Avoid ballistic jumps, sprints, and heavy ankle plantarflexion; train seated/supine hip, core, and upper-body strength.",
+      "ar_note": "تجنب القفز والعدو وتمارين الكاحل عالية الصدمة؛ وحافظ على اللياقة بتمارين الجذع والورك والجزء العلوي."
+    },
+    "hamstring": {
+      "required_safety_tag": "hamstring_safe",
+      "blocked_keywords": ["romanian deadlift", "rdl", "stiff-legged", "stiff legged", "straight-leg", "good morning", "nordic", "hamstring curl", "leg curl", "glute-ham", "glute ham", "deadlift", "kettlebell swing", "sprint", "broad jump", "hamstring stretch"],
+      "caution_muscles": ["hamstrings"],
+      "prehab_muscles": ["gluteus_maximus", "gluteus_medius", "transverse_abdominis", "quadriceps"],
+      "aliases": ["hamstring_strain", "posterior_thigh", "biceps_femoris"],
+      "en_note": "Avoid high-tension eccentric hamstring lengthening and maximal sprints until cleared; prioritize glute activation and core bracing.",
+      "ar_note": "تجنب الشد اللامركزي العنيف على العضلة الخلفية والعدو السريع حتى تمام التعافي، مع التركيز على تنشيط الألوية والجذع."
+    }
+  },
+  "sport_injury_profiles": {
+    "Football": {
+      "primary_injury_risks": ["hamstring", "knee", "ankle"],
+      "prehab_priority_muscles": ["hamstrings", "gluteus_medius", "adductors", "gastrocnemius"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Basketball": {
+      "primary_injury_risks": ["ankle", "knee", "shoulder"],
+      "prehab_priority_muscles": ["gluteus_medius", "gastrocnemius", "soleus", "quadriceps"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Tennis": {
+      "primary_injury_risks": ["elbow", "shoulder", "ankle"],
+      "prehab_priority_muscles": ["infraspinatus_teres_minor", "rhomboids", "forearm_extensors", "gluteus_medius"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Swimming": {
+      "primary_injury_risks": ["shoulder", "lower_back"],
+      "prehab_priority_muscles": ["infraspinatus_teres_minor", "serratus_anterior", "rhomboids", "transverse_abdominis"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Athletics": {
+      "primary_injury_risks": ["hamstring", "ankle", "knee"],
+      "prehab_priority_muscles": ["hamstrings", "soleus", "gluteus_medius", "hip_flexors"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Volleyball": {
+      "primary_injury_risks": ["knee", "ankle", "shoulder"],
+      "prehab_priority_muscles": ["gluteus_medius", "infraspinatus_teres_minor", "gastrocnemius", "quadriceps"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Handball": {
+      "primary_injury_risks": ["shoulder", "knee", "ankle", "elbow"],
+      "prehab_priority_muscles": ["infraspinatus_teres_minor", "gluteus_medius", "hamstrings", "obliques"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Squash": {
+      "primary_injury_risks": ["ankle", "knee", "elbow", "lower_back"],
+      "prehab_priority_muscles": ["gluteus_medius", "forearm_extensors", "hamstrings", "obliques"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Weightlifting": {
+      "primary_injury_risks": ["lower_back", "knee", "shoulder"],
+      "prehab_priority_muscles": ["transverse_abdominis", "gluteus_medius", "rhomboids", "erector_spinae"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Boxing": {
+      "primary_injury_risks": ["shoulder", "elbow", "ankle"],
+      "prehab_priority_muscles": ["serratus_anterior", "infraspinatus_teres_minor", "obliques", "gastrocnemius"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Taekwondo": {
+      "primary_injury_risks": ["hamstring", "knee", "ankle"],
+      "prehab_priority_muscles": ["hip_flexors", "adductors", "gluteus_medius", "hamstrings"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Karate": {
+      "primary_injury_risks": ["knee", "hamstring", "ankle", "shoulder"],
+      "prehab_priority_muscles": ["gluteus_medius", "hip_flexors", "transverse_abdominis", "infraspinatus_teres_minor"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    },
+    "Badminton": {
+      "primary_injury_risks": ["ankle", "knee", "shoulder", "elbow"],
+      "prehab_priority_muscles": ["gluteus_medius", "gastrocnemius", "infraspinatus_teres_minor", "forearm_extensors"],
+      "experience_caps": {"beginner": {"blocked_categories": ["olympic"], "blocked_levels": ["advanced"]}}
+    }
+  },
+  "chatbot_scope_rules": {
+    "allowed_domains": [
+      "sports_training",
+      "exercise_technique",
+      "biomechanics_and_3d_muscles",
+      "injury_prevention_and_phv",
+      "egyptian_sports_nutrition",
+      "recovery_sleep_hydration_acwr"
+    ],
+    "refuse_topics": [
+      "acute_medical_diagnosis_or_prescriptions",
+      "anabolic_steroids_sarms_peds_doping",
+      "software_coding_or_general_programming",
+      "politics_religion_finance_crypto",
+      "unrelated_general_trivia"
+    ],
+    "medical_escalation_keywords": [
+      "sharp pain",
+      "fracture",
+      "broken bone",
+      "concussion",
+      "torn ligament",
+      "swelling won't go down",
+      "numbness",
+      "tingling",
+      "chest pain",
+      "dizziness",
+      "ألم حاد",
+      "كسر",
+      "تمزق",
+      "ارتجاج",
+      "تورم شديد",
+      "تنميل",
+      "ألم في الصدر"
+    ],
+    "medical_escalation_response_en": "These symptoms require immediate evaluation by a qualified sports physician or physiotherapist. Stop training that region immediately and seek clinical assessment before resuming exercise.",
+    "medical_escalation_response_ar": "هذه الأعراض تستدعي التوقف الفوري عن التمرين ومراجعة طبيب إصابات ملاعب أو أخصائي علاج طبيعي لتقييم الحالة سريرياً قبل استئناف النشاط."
+  }
+}

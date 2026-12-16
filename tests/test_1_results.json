@@ -1,0 +1,86 @@
+{
+  "gym_experience_cls": {
+    "LogisticRegression": {
+      "accuracy": 0.8736,
+      "f1_weighted": 0.8734
+    },
+    "RandomForest": {
+      "accuracy": 0.888,
+      "f1_weighted": 0.8867
+    },
+    "XGBoost": {
+      "accuracy": 0.8746,
+      "f1_weighted": 0.8741
+    }
+  },
+  "gym_calories_reg": {
+    "Ridge": {
+      "r2": 0.9783,
+      "mae": 30.4233
+    },
+    "RandomForest": {
+      "r2": 0.9755,
+      "mae": 32.5801
+    },
+    "XGBoost": {
+      "r2": 0.9874,
+      "mae": 21.6985
+    }
+  },
+  "student_perf_cls": {
+    "LogisticRegression": {
+      "accuracy": 0.6885,
+      "f1_weighted": 0.689
+    },
+    "RandomForest": {
+      "accuracy": 0.554,
+      "f1_weighted": 0.5465
+    },
+    "XGBoost": {
+      "accuracy": 0.5922,
+      "f1_weighted": 0.5922
+    }
+  },
+  "rl_risk_cls": {
+    "LogisticRegression": {
+      "accuracy": 0.7914,
+      "f1_weighted": 0.8038
+    },
+    "RandomForest": {
+      "accuracy": 0.8371,
+      "f1_weighted": 0.8356
+    },
+    "XGBoost": {
+      "accuracy": 0.8372,
+      "f1_weighted": 0.8357
+    }
+  },
+  "rl_next_perf_reg": {
+    "Ridge": {
+      "r2": 0.8375,
+      "mae": 2.4339
+    },
+    "RandomForest": {
+      "r2": 0.8295,
+      "mae": 2.499
+    },
+    "XGBoost": {
+      "r2": 0.825,
+      "mae": 2.5301
+    }
+  },
+  "injury_cls": {
+    "LogisticRegression": {
+      "accuracy": 0.58,
+      "f1_weighted": 0.585
+    },
+    "RandomForest": {
+      "accuracy": 0.557,
+      "f1_weighted": 0.549
+    },
+    "XGBoost": {
+      "accuracy": 0.578,
+      "f1_weighted": 0.5551
+    }
+  }
+}

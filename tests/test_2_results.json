@@ -1,0 +1,222 @@
+{
+  "Football": {
+    "total_matched_exercises": 240,
+    "safe_exercises_with_injury_guardrail": 203,
+    "blocked_or_advanced_filtered": 37,
+    "linked_3d_glb_count": 7,
+    "sample_4_exercises": [
+      {
+        "name": "3/4 Sit-Up",
+        "primaryMuscles": [
+          "abdominals"
+        ],
+        "equipment": "body only",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternate Leg Diagonal Bound",
+        "primaryMuscles": [
+          "quadriceps"
+        ],
+        "equipment": null,
+        "category": "plyometrics",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Hang Clean",
+        "primaryMuscles": [
+          "hamstrings"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "intermediate"
+      },
+      {
+        "name": "Balance Board",
+        "primaryMuscles": [
+          "calves"
+        ],
+        "equipment": "other",
+        "category": "strength",
+        "level": "beginner"
+      }
+    ]
+  },
+  "Basketball": {
+    "total_matched_exercises": 345,
+    "safe_exercises_with_injury_guardrail": 297,
+    "blocked_or_advanced_filtered": 48,
+    "linked_3d_glb_count": 7,
+    "sample_4_exercises": [
+      {
+        "name": "3/4 Sit-Up",
+        "primaryMuscles": [
+          "abdominals"
+        ],
+        "equipment": "body only",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternate Leg Diagonal Bound",
+        "primaryMuscles": [
+          "quadriceps"
+        ],
+        "equipment": null,
+        "category": "plyometrics",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Cable Shoulder Press",
+        "primaryMuscles": [
+          "shoulders"
+        ],
+        "equipment": "cable",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Hang Clean",
+        "primaryMuscles": [
+          "hamstrings"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "intermediate"
+      }
+    ]
+  },
+  "Swimming": {
+    "total_matched_exercises": 409,
+    "safe_exercises_with_injury_guardrail": 370,
+    "blocked_or_advanced_filtered": 39,
+    "linked_3d_glb_count": 6,
+    "sample_4_exercises": [
+      {
+        "name": "3/4 Sit-Up",
+        "primaryMuscles": [
+          "abdominals"
+        ],
+        "equipment": "body only",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Cable Shoulder Press",
+        "primaryMuscles": [
+          "shoulders"
+        ],
+        "equipment": "cable",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Floor Press",
+        "primaryMuscles": [
+          "chest"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Kettlebell Row",
+        "primaryMuscles": [
+          "middle back"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "intermediate"
+      }
+    ]
+  },
+  "Athletics": {
+    "total_matched_exercises": 267,
+    "safe_exercises_with_injury_guardrail": 233,
+    "blocked_or_advanced_filtered": 34,
+    "linked_3d_glb_count": 7,
+    "sample_4_exercises": [
+      {
+        "name": "3/4 Sit-Up",
+        "primaryMuscles": [
+          "abdominals"
+        ],
+        "equipment": "body only",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternate Leg Diagonal Bound",
+        "primaryMuscles": [
+          "quadriceps"
+        ],
+        "equipment": null,
+        "category": "plyometrics",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Hang Clean",
+        "primaryMuscles": [
+          "hamstrings"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "intermediate"
+      },
+      {
+        "name": "Balance Board",
+        "primaryMuscles": [
+          "calves"
+        ],
+        "equipment": "other",
+        "category": "strength",
+        "level": "beginner"
+      }
+    ]
+  },
+  "Tennis": {
+    "total_matched_exercises": 344,
+    "safe_exercises_with_injury_guardrail": 320,
+    "blocked_or_advanced_filtered": 24,
+    "linked_3d_glb_count": 7,
+    "sample_4_exercises": [
+      {
+        "name": "3/4 Sit-Up",
+        "primaryMuscles": [
+          "abdominals"
+        ],
+        "equipment": "body only",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternate Leg Diagonal Bound",
+        "primaryMuscles": [
+          "quadriceps"
+        ],
+        "equipment": null,
+        "category": "plyometrics",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Cable Shoulder Press",
+        "primaryMuscles": [
+          "shoulders"
+        ],
+        "equipment": "cable",
+        "category": "strength",
+        "level": "beginner"
+      },
+      {
+        "name": "Alternating Kettlebell Row",
+        "primaryMuscles": [
+          "middle back"
+        ],
+        "equipment": "kettlebells",
+        "category": "strength",
+        "level": "intermediate"
+      }
+    ]
+  }
+}

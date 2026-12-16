@@ -1,0 +1,46 @@
+{
+  "port_probed": 56951,
+  "assets": {
+    "/viewer_test.html": {
+      "status": 200,
+      "bytes": 6387,
+      "glb_magic_ok": null
+    },
+    "/node_modules/three/build/three.module.js": {
+      "status": 200,
+      "bytes": 658900,
+      "glb_magic_ok": null
+    },
+    "/node_modules/three/examples/jsm/controls/OrbitControls.js": {
+      "status": 200,
+      "bytes": 40918,
+      "glb_magic_ok": null
+    },
+    "/node_modules/three/examples/jsm/loaders/GLTFLoader.js": {
+      "status": 200,
+      "bytes": 119861,
+      "glb_magic_ok": null
+    },
+    "/models_glb/pack/models/squat.glb": {
+      "status": 200,
+      "bytes": 2686984,
+      "glb_magic_ok": true
+    },
+    "/models_glb/pack/models/push_up.glb": {
+      "status": 200,
+      "bytes": 2686080,
+      "glb_magic_ok": true
+    },
+    "/models_glb/pack/models/bicep_curl.glb": {
+      "status": 200,
+      "bytes": 2665296,
+      "glb_magic_ok": true
+    },
+    "/models_glb/pack/models/romanian_deadlift.glb": {
+      "status": 200,
+      "bytes": 2668648,
+      "glb_magic_ok": true
+    }
+  },
+  "total_valid_glbs": 24
+}

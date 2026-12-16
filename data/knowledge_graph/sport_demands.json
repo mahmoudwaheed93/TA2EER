@@ -1,0 +1,262 @@
+{
+  "Football": {
+    "ar_name": "كرة القدم",
+    "demands": {
+      "strength": 0.7,
+      "power": 0.9,
+      "speed": 0.95,
+      "agility": 0.9,
+      "endurance": 0.9,
+      "mobility": 0.75,
+      "core": 0.85
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "hamstrings",
+      "gluteus_maximus",
+      "gastrocnemius",
+      "rectus_abdominis",
+      "hip_flexors"
+    ]
+  },
+  "Basketball": {
+    "ar_name": "كرة السلة",
+    "demands": {
+      "strength": 0.75,
+      "power": 0.95,
+      "speed": 0.85,
+      "agility": 0.9,
+      "endurance": 0.8,
+      "mobility": 0.75,
+      "core": 0.85
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gluteus_maximus",
+      "gastrocnemius",
+      "anterior_deltoid",
+      "pectoralis_major",
+      "rectus_abdominis"
+    ]
+  },
+  "Tennis": {
+    "ar_name": "التنس",
+    "demands": {
+      "strength": 0.7,
+      "power": 0.85,
+      "speed": 0.85,
+      "agility": 0.95,
+      "endurance": 0.8,
+      "mobility": 0.85,
+      "core": 0.9
+    },
+    "priority_muscles": [
+      "obliques",
+      "anterior_deltoid",
+      "forearm_flexors",
+      "quadriceps",
+      "gluteus_medius",
+      "rhomboids"
+    ]
+  },
+  "Swimming": {
+    "ar_name": "السباحة",
+    "demands": {
+      "strength": 0.8,
+      "power": 0.8,
+      "speed": 0.85,
+      "agility": 0.5,
+      "endurance": 0.95,
+      "mobility": 0.9,
+      "core": 0.95
+    },
+    "priority_muscles": [
+      "latissimus_dorsi",
+      "pectoralis_major",
+      "anterior_deltoid",
+      "triceps_brachii",
+      "rectus_abdominis",
+      "quadriceps"
+    ]
+  },
+  "Athletics": {
+    "ar_name": "ألعاب القوى",
+    "demands": {
+      "strength": 0.75,
+      "power": 0.95,
+      "speed": 1.0,
+      "agility": 0.75,
+      "endurance": 0.85,
+      "mobility": 0.8,
+      "core": 0.85
+    },
+    "priority_muscles": [
+      "hamstrings",
+      "quadriceps",
+      "gluteus_maximus",
+      "gastrocnemius",
+      "soleus",
+      "hip_flexors"
+    ]
+  },
+  "Volleyball": {
+    "ar_name": "الكرة الطائرة",
+    "demands": {
+      "strength": 0.75,
+      "power": 0.95,
+      "speed": 0.75,
+      "agility": 0.85,
+      "endurance": 0.7,
+      "mobility": 0.8,
+      "core": 0.85
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gluteus_maximus",
+      "gastrocnemius",
+      "anterior_deltoid",
+      "triceps_brachii",
+      "rectus_abdominis"
+    ]
+  },
+  "Handball": {
+    "ar_name": "كرة اليد",
+    "demands": {
+      "strength": 0.85,
+      "power": 0.9,
+      "speed": 0.85,
+      "agility": 0.9,
+      "endurance": 0.85,
+      "mobility": 0.75,
+      "core": 0.9
+    },
+    "priority_muscles": [
+      "pectoralis_major",
+      "anterior_deltoid",
+      "triceps_brachii",
+      "quadriceps",
+      "obliques",
+      "latissimus_dorsi"
+    ]
+  },
+  "Squash": {
+    "ar_name": "الإسكواش",
+    "demands": {
+      "strength": 0.65,
+      "power": 0.8,
+      "speed": 0.9,
+      "agility": 1.0,
+      "endurance": 0.95,
+      "mobility": 0.85,
+      "core": 0.9
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gluteus_maximus",
+      "hamstrings",
+      "forearm_flexors",
+      "obliques",
+      "gastrocnemius"
+    ]
+  },
+  "Weightlifting": {
+    "ar_name": "رفع الأثقال",
+    "demands": {
+      "strength": 1.0,
+      "power": 0.95,
+      "speed": 0.6,
+      "agility": 0.4,
+      "endurance": 0.5,
+      "mobility": 0.85,
+      "core": 0.95
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gluteus_maximus",
+      "erector_spinae",
+      "trapezius",
+      "pectoralis_major",
+      "latissimus_dorsi"
+    ]
+  },
+  "Boxing": {
+    "ar_name": "الملاكمة",
+    "demands": {
+      "strength": 0.8,
+      "power": 0.9,
+      "speed": 0.9,
+      "agility": 0.9,
+      "endurance": 0.95,
+      "mobility": 0.8,
+      "core": 0.95
+    },
+    "priority_muscles": [
+      "anterior_deltoid",
+      "pectoralis_major",
+      "triceps_brachii",
+      "obliques",
+      "rectus_abdominis",
+      "gastrocnemius"
+    ]
+  },
+  "Taekwondo": {
+    "ar_name": "التايكوندو",
+    "demands": {
+      "strength": 0.7,
+      "power": 0.95,
+      "speed": 0.95,
+      "agility": 0.95,
+      "endurance": 0.85,
+      "mobility": 1.0,
+      "core": 0.9
+    },
+    "priority_muscles": [
+      "hip_flexors",
+      "quadriceps",
+      "hamstrings",
+      "gluteus_medius",
+      "gastrocnemius",
+      "obliques"
+    ]
+  },
+  "Karate": {
+    "ar_name": "الكاراتيه",
+    "demands": {
+      "strength": 0.75,
+      "power": 0.95,
+      "speed": 0.95,
+      "agility": 0.9,
+      "endurance": 0.8,
+      "mobility": 0.95,
+      "core": 0.9
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gluteus_maximus",
+      "anterior_deltoid",
+      "triceps_brachii",
+      "obliques",
+      "hip_flexors"
+    ]
+  },
+  "Badminton": {
+    "ar_name": "الريشة الطائرة",
+    "demands": {
+      "strength": 0.65,
+      "power": 0.85,
+      "speed": 0.9,
+      "agility": 0.95,
+      "endurance": 0.85,
+      "mobility": 0.85,
+      "core": 0.85
+    },
+    "priority_muscles": [
+      "quadriceps",
+      "gastrocnemius",
+      "anterior_deltoid",
+      "forearm_flexors",
+      "obliques",
+      "gluteus_maximus"
+    ]
+  }
+}

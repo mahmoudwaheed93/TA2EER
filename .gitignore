@@ -1,0 +1,14 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Large / incomplete raw downloads & local temp
+data/raw/hf-gym-exercises/
+*.incomplete
+*.lock
+.DS_Store
+Thumbs.db

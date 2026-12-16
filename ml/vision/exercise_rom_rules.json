@@ -1,0 +1,1184 @@
+{
+  "schema_version": "1.0.0",
+  "landmark_indices": {
+    "nose": 0,
+    "left_eye_inner": 1,
+    "left_eye": 2,
+    "left_eye_outer": 3,
+    "right_eye_inner": 4,
+    "right_eye": 5,
+    "right_eye_outer": 6,
+    "left_ear": 7,
+    "right_ear": 8,
+    "mouth_left": 9,
+    "mouth_right": 10,
+    "left_shoulder": 11,
+    "right_shoulder": 12,
+    "left_elbow": 13,
+    "right_elbow": 14,
+    "left_wrist": 15,
+    "right_wrist": 16,
+    "left_pinky": 17,
+    "right_pinky": 18,
+    "left_index": 19,
+    "right_index": 20,
+    "left_thumb": 21,
+    "right_thumb": 22,
+    "left_hip": 23,
+    "right_hip": 24,
+    "left_knee": 25,
+    "right_knee": 26,
+    "left_ankle": 27,
+    "right_ankle": 28,
+    "left_heel": 29,
+    "right_heel": 30,
+    "left_foot_index": 31,
+    "right_foot_index": 32
+  },
+  "aliases": {
+    "squat": "squat",
+    "squats": "squat",
+    "bodyweight_squat": "squat",
+    "bodyweight_squats": "squat",
+    "barbell_squat": "squat",
+    "barbell_full_squat": "squat",
+    "back_squat": "squat",
+    "front_squat": "squat",
+    "goblet_squat": "squat",
+    "air_squat": "squat",
+    "free_bodyweight_squat": "squat",
+    "free_barbell_squat": "squat",
+    "free_barbell_full_squat": "squat",
+    "repdb_bodyweight-squat": "squat",
+    "repdb_bodyweight_squat": "squat",
+    "repdb_squat": "squat",
+    "repdb_barbell-box-squat": "squat",
+    "sumo_squat": "sumo_squat",
+    "sumo_squats": "sumo_squat",
+    "plie_squat": "sumo_squat",
+    "plie_dumbbell_squat": "sumo_squat",
+    "free_plie_dumbbell_squat": "sumo_squat",
+    "repdb_sumo-squat": "sumo_squat",
+    "repdb_sumo_squat": "sumo_squat",
+    "lunge": "lunge",
+    "lunges": "lunge",
+    "forward_lunge": "lunge",
+    "dumbbell_lunges": "lunge",
+    "dumbbell_lunge": "lunge",
+    "barbell_lunge": "lunge",
+    "walking_lunge": "lunge",
+    "bodyweight_walking_lunge": "lunge",
+    "free_dumbbell_lunges": "lunge",
+    "free_barbell_lunge": "lunge",
+    "repdb_lunge": "lunge",
+    "repdb_db-lunge": "lunge",
+    "repdb_barbell-lunge": "lunge",
+    "reverse_lunge": "reverse_lunge",
+    "rear_lunge": "reverse_lunge",
+    "dumbbell_rear_lunge": "reverse_lunge",
+    "free_dumbbell_rear_lunge": "reverse_lunge",
+    "repdb_reverse-lunge": "reverse_lunge",
+    "repdb_reverse_lunge": "reverse_lunge",
+    "repdb_bodyweight-reverse-lunge": "reverse_lunge",
+    "repdb_barbell-reverse-lunge": "reverse_lunge",
+    "romanian_deadlift": "romanian_deadlift",
+    "rdl": "romanian_deadlift",
+    "stiff_leg_deadlift": "romanian_deadlift",
+    "dumbbell_romanian_deadlift": "romanian_deadlift",
+    "free_romanian_deadlift": "romanian_deadlift",
+    "repdb_romanian-deadlift": "romanian_deadlift",
+    "repdb_romanian_deadlift": "romanian_deadlift",
+    "repdb_banded-romanian-deadlift": "romanian_deadlift",
+    "deadlift": "deadlift",
+    "deadlifts": "deadlift",
+    "barbell_deadlift": "deadlift",
+    "conventional_deadlift": "deadlift",
+    "dumbbell_deadlift": "deadlift",
+    "free_barbell_deadlift": "deadlift",
+    "repdb_deadlift": "deadlift",
+    "repdb_dumbbell-deadlift": "deadlift",
+    "push_up": "push_up",
+    "push_ups": "push_up",
+    "pushup": "push_up",
+    "pushups": "push_up",
+    "free_pushups": "push_up",
+    "repdb_push-up": "push_up",
+    "repdb_push_up": "push_up",
+    "repdb_close-grip-push-ups": "push_up",
+    "bicep_curl": "bicep_curl",
+    "bicep_curls": "bicep_curl",
+    "biceps_curl": "bicep_curl",
+    "barbell_curl": "bicep_curl",
+    "dumbbell_curl": "bicep_curl",
+    "dumbbell_bicep_curl": "bicep_curl",
+    "standing_bicep_curl": "bicep_curl",
+    "free_barbell_curl": "bicep_curl",
+    "repdb_bicep-curl": "bicep_curl",
+    "repdb_bicep_curl": "bicep_curl",
+    "repdb_barbell-curl": "bicep_curl",
+    "repdb_barbell_curl": "bicep_curl",
+    "hammer_curl": "hammer_curl",
+    "hammer_curls": "hammer_curl",
+    "alternate_hammer_curl": "hammer_curl",
+    "dumbbell_hammer_curl": "hammer_curl",
+    "free_hammer_curls": "hammer_curl",
+    "free_alternate_hammer_curl": "hammer_curl",
+    "repdb_hammer-curl": "hammer_curl",
+    "repdb_hammer_curl": "hammer_curl",
+    "dumbbell_shoulder_press": "dumbbell_shoulder_press",
+    "shoulder_press": "dumbbell_shoulder_press",
+    "db_shoulder_press": "dumbbell_shoulder_press",
+    "arnold_press": "dumbbell_shoulder_press",
+    "free_dumbbell_shoulder_press": "dumbbell_shoulder_press",
+    "repdb_dumbbell-shoulder-press": "dumbbell_shoulder_press",
+    "repdb_dumbbell_shoulder_press": "dumbbell_shoulder_press",
+    "overhead_press": "overhead_press",
+    "ohp": "overhead_press",
+    "barbell_shoulder_press": "overhead_press",
+    "military_press": "overhead_press",
+    "standing_overhead_press": "overhead_press",
+    "free_barbell_shoulder_press": "overhead_press",
+    "repdb_ohp": "overhead_press",
+    "repdb_overhead-press": "overhead_press",
+    "repdb_bodyweight-overhead-press": "overhead_press",
+    "repdb_banded-overhead-press": "overhead_press",
+    "lateral_raise": "lateral_raise",
+    "lateral_raises": "lateral_raise",
+    "side_lateral_raise": "lateral_raise",
+    "dumbbell_lateral_raise": "lateral_raise",
+    "lat_raise": "lateral_raise",
+    "free_side_lateral_raise": "lateral_raise",
+    "repdb_lateral-raise": "lateral_raise",
+    "repdb_lateral_raise": "lateral_raise",
+    "repdb_bodyweight-lateral-raise": "lateral_raise",
+    "front_raise": "front_raise",
+    "front_raises": "front_raise",
+    "front_dumbbell_raise": "front_raise",
+    "dumbbell_front_raise": "front_raise",
+    "free_front_dumbbell_raise": "front_raise",
+    "repdb_front-raise": "front_raise",
+    "repdb_dumbbell-front-raise": "front_raise",
+    "repdb_barbell-front-raise": "front_raise",
+    "glute_bridge": "glute_bridge",
+    "hip_bridge": "glute_bridge",
+    "butt_lift_bridge": "glute_bridge",
+    "barbell_glute_bridge": "glute_bridge",
+    "free_butt_lift_bridge": "glute_bridge",
+    "free_barbell_glute_bridge": "glute_bridge",
+    "repdb_glute-bridge": "glute_bridge",
+    "repdb_glute_bridge": "glute_bridge",
+    "repdb_barbell-glute-bridge": "glute_bridge",
+    "bent_over_row": "bent_over_row",
+    "bent_over_barbell_row": "bent_over_row",
+    "bent_over_db_row": "bent_over_row",
+    "barbell_row": "bent_over_row",
+    "dumbbell_row": "bent_over_row",
+    "free_bent_over_barbell_row": "bent_over_row",
+    "repdb_bent-over-row": "bent_over_row",
+    "repdb_bent-over-db-row": "bent_over_row",
+    "repdb_bent_over_db_row": "bent_over_row",
+    "repdb_bent-over-ez-bar-row": "bent_over_row",
+    "repdb_barbell-row": "bent_over_row",
+    "plank": "plank",
+    "forearm_plank": "plank",
+    "high_plank": "plank",
+    "free_plank": "plank",
+    "repdb_plank": "plank",
+    "wall_sit": "wall_sit",
+    "wallsit": "wall_sit",
+    "repdb_wall-sit": "wall_sit",
+    "repdb_wall_sit": "wall_sit",
+    "crunch": "crunch",
+    "crunches": "crunch",
+    "abdominal_crunch": "crunch",
+    "free_crunches": "crunch",
+    "repdb_crunch": "crunch",
+    "repdb_crunches": "crunch",
+    "calf_raise": "calf_raise",
+    "calf_raises": "calf_raise",
+    "standing_calf_raise": "calf_raise",
+    "standing_calf_raises": "calf_raise",
+    "free_standing_calf_raises": "calf_raise",
+    "repdb_calf-raise": "calf_raise",
+    "repdb_bodyweight-calf-raise": "calf_raise",
+    "repdb_barbell-calf-raise": "calf_raise",
+    "good_morning": "good_morning",
+    "good_mornings": "good_morning",
+    "free_good_morning": "good_morning",
+    "repdb_good-morning": "good_morning",
+    "repdb_bodyweight-good-morning": "good_morning",
+    "high_knees": "high_knees",
+    "high_knee": "high_knees",
+    "repdb_high-knees": "high_knees",
+    "jumping_jack": "jumping_jack",
+    "jumping_jacks": "jumping_jack",
+    "repdb_jumping-jacks": "jumping_jack",
+    "overhead_tricep_extension": "overhead_tricep_extension",
+    "tricep_extension": "overhead_tricep_extension",
+    "repdb_kettlebell-overhead-tricep-extension": "overhead_tricep_extension",
+    "repdb_cable-overhead-tricep-extension": "overhead_tricep_extension",
+    "superman": "superman",
+    "free_superman": "superman",
+    "repdb_superman": "superman",
+    "generic": "generic"
+  },
+  "exercises": {
+    "squat": {
+      "display_name": "Squat",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "knee_flexion",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_flexion": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "start_angle": 155.0,
+        "target_angle": 100.0,
+        "ideal_angle": 85.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Go deeper — bend knees until thighs reach parallel",
+      "form_checks": [
+        {
+          "id": "knee_valgus",
+          "metric": "knee_valgus_ratio",
+          "op": "lt",
+          "threshold": 0.78,
+          "condition": {"metric": "primary_angle", "op": "lt", "threshold": 135.0},
+          "message": "Push knees outward in line with toes — avoid inward collapse",
+          "severity": "warning"
+        },
+        {
+          "id": "excessive_forward_lean",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 45.0,
+          "message": "Keep chest upright — avoid excessive forward torso lean",
+          "severity": "warning"
+        },
+        {
+          "id": "bilateral_asymmetry",
+          "metric": "bilateral_asymmetry",
+          "op": "gt",
+          "threshold": 18.0,
+          "message": "Distribute weight evenly across both legs",
+          "severity": "info"
+        }
+      ]
+    },
+    "sumo_squat": {
+      "display_name": "Sumo Squat",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "knee_flexion",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_flexion": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "start_angle": 155.0,
+        "target_angle": 100.0,
+        "ideal_angle": 85.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Lower deeper into the wide squat until thighs reach parallel",
+      "form_checks": [
+        {
+          "id": "stance_too_narrow",
+          "metric": "stance_width_ratio",
+          "op": "lt",
+          "threshold": 1.3,
+          "message": "Widen your stance and turn toes out 30-45 degrees",
+          "severity": "info"
+        },
+        {
+          "id": "knee_valgus",
+          "metric": "knee_valgus_ratio",
+          "op": "lt",
+          "threshold": 0.80,
+          "condition": {"metric": "primary_angle", "op": "lt", "threshold": 135.0},
+          "message": "Track knees outward over toes",
+          "severity": "warning"
+        },
+        {
+          "id": "excessive_forward_lean",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 40.0,
+          "message": "Keep torso upright between the hips",
+          "severity": "warning"
+        }
+      ]
+    },
+    "lunge": {
+      "display_name": "Forward Lunge",
+      "mode": "rep_flexion",
+      "side_strategy": "min_visible",
+      "primary_angle": {
+        "name": "front_knee_flexion",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_flexion": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "start_angle": 150.0,
+        "target_angle": 100.0,
+        "ideal_angle": 90.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Lower hips until front knee reaches ~90 degrees",
+      "form_checks": [
+        {
+          "id": "excessive_forward_lean",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 32.0,
+          "message": "Keep your torso tall and stacked over the hips",
+          "severity": "warning"
+        },
+        {
+          "id": "knee_valgus",
+          "metric": "knee_valgus_ratio",
+          "op": "lt",
+          "threshold": 0.72,
+          "condition": {"metric": "primary_angle", "op": "lt", "threshold": 130.0},
+          "message": "Keep front knee aligned over the ankle",
+          "severity": "warning"
+        }
+      ]
+    },
+    "reverse_lunge": {
+      "display_name": "Reverse Lunge",
+      "mode": "rep_flexion",
+      "side_strategy": "min_visible",
+      "primary_angle": {
+        "name": "front_knee_flexion",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_flexion": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "start_angle": 150.0,
+        "target_angle": 105.0,
+        "ideal_angle": 90.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Drop back knee lower until front thigh is near parallel",
+      "form_checks": [
+        {
+          "id": "excessive_forward_lean",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 32.0,
+          "message": "Keep chest upright as you step back",
+          "severity": "warning"
+        }
+      ]
+    },
+    "romanian_deadlift": {
+      "display_name": "Romanian Deadlift",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "hip_hinge",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_flexion": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 155.0,
+        "target_angle": 95.0,
+        "ideal_angle": 75.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 22.0,
+        "min_rep_duration_sec": 0.5
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Hinge deeper at the hips while keeping a flat back",
+      "form_checks": [
+        {
+          "id": "excessive_knee_bend",
+          "metric": "secondary_knee_angle",
+          "op": "lt",
+          "threshold": 125.0,
+          "message": "Keep only a soft knee bend — hinge from the hips rather than squatting",
+          "severity": "warning"
+        },
+        {
+          "id": "bilateral_asymmetry",
+          "metric": "bilateral_asymmetry",
+          "op": "gt",
+          "threshold": 18.0,
+          "message": "Keep hips square and balanced",
+          "severity": "info"
+        }
+      ]
+    },
+    "deadlift": {
+      "display_name": "Deadlift",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "hip_hinge",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_flexion": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 158.0,
+        "target_angle": 95.0,
+        "ideal_angle": 75.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 22.0,
+        "min_rep_duration_sec": 0.5
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Complete full hip hinge to floor and lock out tall at the top",
+      "form_checks": [
+        {
+          "id": "bilateral_asymmetry",
+          "metric": "bilateral_asymmetry",
+          "op": "gt",
+          "threshold": 18.0,
+          "message": "Drive evenly through both feet with level shoulders",
+          "severity": "warning"
+        }
+      ]
+    },
+    "push_up": {
+      "display_name": "Push-Up",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "elbow_flexion",
+        "left": [11, 13, 15],
+        "right": [12, 14, 16],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "body_line": {"left": [11, 23, 27], "right": [12, 24, 28]},
+        "elbow_flare": {"left": [23, 11, 13], "right": [24, 12, 14]}
+      },
+      "thresholds": {
+        "start_angle": 150.0,
+        "target_angle": 100.0,
+        "ideal_angle": 85.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Lower chest closer to the floor until elbows bend past 100 degrees",
+      "form_checks": [
+        {
+          "id": "hips_sagging",
+          "metric": "hip_sag_offset",
+          "op": "gt",
+          "threshold": 0.06,
+          "message": "Brace your core and glutes — avoid letting hips sag",
+          "severity": "warning"
+        },
+        {
+          "id": "hips_too_high",
+          "metric": "hip_sag_offset",
+          "op": "lt",
+          "threshold": -0.08,
+          "message": "Lower your hips to form a straight plank line",
+          "severity": "warning"
+        },
+        {
+          "id": "elbow_flare",
+          "metric": "elbow_flare_angle",
+          "op": "gt",
+          "threshold": 75.0,
+          "condition": {"metric": "primary_angle", "op": "lt", "threshold": 135.0},
+          "message": "Tuck elbows closer to ~45 degrees from your torso",
+          "severity": "warning"
+        }
+      ]
+    },
+    "bicep_curl": {
+      "display_name": "Bicep Curl",
+      "mode": "rep_flexion",
+      "side_strategy": "bilateral_alternating",
+      "primary_angle": {
+        "name": "elbow_flexion",
+        "left": [11, 13, 15],
+        "right": [12, 14, 16],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "shoulder_swing": {"left": [23, 11, 13], "right": [24, 12, 14]}
+      },
+      "thresholds": {
+        "start_angle": 140.0,
+        "target_angle": 95.0,
+        "ideal_angle": 65.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.35
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Curl all the way up and extend fully at the bottom",
+      "form_checks": [
+        {
+          "id": "elbow_swing",
+          "metric": "elbow_flare_angle",
+          "op": "gt",
+          "threshold": 45.0,
+          "message": "Keep upper arms pinned to your sides — avoid swinging elbows forward",
+          "severity": "warning"
+        },
+        {
+          "id": "torso_sway",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Keep torso steady — avoid leaning to swing the weight",
+          "severity": "warning"
+        }
+      ]
+    },
+    "hammer_curl": {
+      "display_name": "Hammer Curl",
+      "mode": "rep_flexion",
+      "side_strategy": "bilateral_alternating",
+      "primary_angle": {
+        "name": "elbow_flexion",
+        "left": [11, 13, 15],
+        "right": [12, 14, 16],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "shoulder_swing": {"left": [23, 11, 13], "right": [24, 12, 14]}
+      },
+      "thresholds": {
+        "start_angle": 140.0,
+        "target_angle": 95.0,
+        "ideal_angle": 65.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.35
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Curl through full range of motion without swinging",
+      "form_checks": [
+        {
+          "id": "elbow_swing",
+          "metric": "elbow_flare_angle",
+          "op": "gt",
+          "threshold": 45.0,
+          "message": "Keep elbows locked at your ribs",
+          "severity": "warning"
+        },
+        {
+          "id": "torso_sway",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Avoid torso momentum",
+          "severity": "warning"
+        }
+      ]
+    },
+    "dumbbell_shoulder_press": {
+      "display_name": "Dumbbell Shoulder Press",
+      "mode": "rep_extension",
+      "side_strategy": "mean_visible",
+      "primary_angle": {
+        "name": "shoulder_elevation",
+        "left": [23, 11, 13],
+        "right": [24, 12, 14],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "elbow_extension": {"left": [11, 13, 15], "right": [12, 14, 16]}
+      },
+      "thresholds": {
+        "start_angle": 90.0,
+        "target_angle": 145.0,
+        "ideal_angle": 160.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Press weights fully overhead toward lockout",
+      "form_checks": [
+        {
+          "id": "arm_asymmetry",
+          "metric": "wrist_height_asymmetry",
+          "op": "gt",
+          "threshold": 0.18,
+          "message": "Press both dumbbells evenly to the same height",
+          "severity": "warning"
+        },
+        {
+          "id": "torso_lean_back",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Brace your core — avoid arching or leaning back",
+          "severity": "warning"
+        }
+      ]
+    },
+    "overhead_press": {
+      "display_name": "Overhead Press",
+      "mode": "rep_extension",
+      "side_strategy": "mean_visible",
+      "primary_angle": {
+        "name": "shoulder_elevation",
+        "left": [23, 11, 13],
+        "right": [24, 12, 14],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "elbow_extension": {"left": [11, 13, 15], "right": [12, 14, 16]}
+      },
+      "thresholds": {
+        "start_angle": 90.0,
+        "target_angle": 145.0,
+        "ideal_angle": 160.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Press straight overhead to full lockout",
+      "form_checks": [
+        {
+          "id": "arm_asymmetry",
+          "metric": "wrist_height_asymmetry",
+          "op": "gt",
+          "threshold": 0.16,
+          "message": "Keep bar level overhead",
+          "severity": "warning"
+        },
+        {
+          "id": "torso_lean_back",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Squeeze glutes and core — avoid lower-back arch",
+          "severity": "warning"
+        }
+      ]
+    },
+    "lateral_raise": {
+      "display_name": "Lateral Raise",
+      "mode": "rep_extension",
+      "side_strategy": "mean_visible",
+      "primary_angle": {
+        "name": "shoulder_abduction",
+        "left": [23, 11, 13],
+        "right": [24, 12, 14],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "elbow_angle": {"left": [11, 13, 15], "right": [12, 14, 16]}
+      },
+      "thresholds": {
+        "start_angle": 35.0,
+        "target_angle": 85.0,
+        "ideal_angle": 95.0,
+        "entry_hysteresis": 10.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.35
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Raise arms up to shoulder height (~90 degrees)",
+      "form_checks": [
+        {
+          "id": "raising_too_high",
+          "metric": "primary_angle",
+          "op": "gt",
+          "threshold": 115.0,
+          "message": "Stop at shoulder height to avoid shoulder impingement",
+          "severity": "warning"
+        },
+        {
+          "id": "bent_elbows",
+          "metric": "secondary_elbow_angle",
+          "op": "lt",
+          "threshold": 115.0,
+          "message": "Keep only a slight bend in the elbows",
+          "severity": "info"
+        },
+        {
+          "id": "torso_sway",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 20.0,
+          "message": "Avoid swinging your torso to lift the weights",
+          "severity": "warning"
+        }
+      ]
+    },
+    "front_raise": {
+      "display_name": "Front Raise",
+      "mode": "rep_extension",
+      "side_strategy": "max_visible",
+      "primary_angle": {
+        "name": "shoulder_flexion",
+        "left": [23, 11, 13],
+        "right": [24, 12, 14],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "elbow_angle": {"left": [11, 13, 15], "right": [12, 14, 16]}
+      },
+      "thresholds": {
+        "start_angle": 35.0,
+        "target_angle": 85.0,
+        "ideal_angle": 95.0,
+        "entry_hysteresis": 10.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.35
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Raise arm smoothly to shoulder height",
+      "form_checks": [
+        {
+          "id": "raising_too_high",
+          "metric": "primary_angle",
+          "op": "gt",
+          "threshold": 120.0,
+          "message": "Control height at shoulder level",
+          "severity": "info"
+        },
+        {
+          "id": "torso_sway",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 20.0,
+          "message": "Keep torso steady — do not lean back",
+          "severity": "warning"
+        }
+      ]
+    },
+    "glute_bridge": {
+      "display_name": "Glute Bridge",
+      "mode": "rep_extension",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "hip_extension",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_flexion": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 145.0,
+        "target_angle": 165.0,
+        "ideal_angle": 175.0,
+        "entry_hysteresis": 5.0,
+        "min_rom_delta": 10.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Drive hips higher until knees, hips, and shoulders align",
+      "form_checks": [
+        {
+          "id": "pelvic_asymmetry",
+          "metric": "bilateral_asymmetry",
+          "op": "gt",
+          "threshold": 15.0,
+          "message": "Keep hips level as you bridge upward",
+          "severity": "info"
+        }
+      ]
+    },
+    "bent_over_row": {
+      "display_name": "Bent-Over Row",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "elbow_flexion",
+        "left": [11, 13, 15],
+        "right": [12, 14, 16],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_hinge": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "start_angle": 148.0,
+        "target_angle": 100.0,
+        "ideal_angle": 80.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Pull weight all the way to the lower ribs and squeeze shoulder blades",
+      "form_checks": [
+        {
+          "id": "torso_too_upright",
+          "metric": "secondary_hip_angle",
+          "op": "gt",
+          "threshold": 145.0,
+          "message": "Maintain your hip hinge — avoid standing upright during the row",
+          "severity": "warning"
+        }
+      ]
+    },
+    "plank": {
+      "display_name": "Plank",
+      "mode": "isometric",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "body_line",
+        "left": [11, 23, 27],
+        "right": [12, 24, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_extension": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "hold_min_angle": 160.0,
+        "hold_max_angle": 185.0,
+        "ideal_angle": 175.0,
+        "target_hold_sec": 30.0
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Keep a straight line from shoulders through hips to ankles",
+      "form_checks": [
+        {
+          "id": "hips_sagging",
+          "metric": "hip_sag_offset",
+          "op": "gt",
+          "threshold": 0.06,
+          "message": "Engage core and glutes — hips are sagging",
+          "severity": "warning"
+        },
+        {
+          "id": "hips_too_high",
+          "metric": "hip_sag_offset",
+          "op": "lt",
+          "threshold": -0.06,
+          "message": "Lower hips in line with shoulders and ankles",
+          "severity": "warning"
+        },
+        {
+          "id": "knees_bent",
+          "metric": "secondary_knee_angle",
+          "op": "lt",
+          "threshold": 155.0,
+          "message": "Keep knees straight and quads engaged",
+          "severity": "warning"
+        }
+      ]
+    },
+    "wall_sit": {
+      "display_name": "Wall Sit",
+      "mode": "isometric",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "knee_flexion",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "hip_flexion": {"left": [11, 23, 25], "right": [12, 24, 26]}
+      },
+      "thresholds": {
+        "hold_min_angle": 75.0,
+        "hold_max_angle": 110.0,
+        "ideal_angle": 90.0,
+        "target_hold_sec": 30.0
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Hold knees near 90 degrees with back flat",
+      "form_checks": [
+        {
+          "id": "hips_too_high",
+          "metric": "primary_angle",
+          "op": "gt",
+          "threshold": 110.0,
+          "message": "Slide lower down the wall until knees reach ~90 degrees",
+          "severity": "warning"
+        },
+        {
+          "id": "too_deep",
+          "metric": "primary_angle",
+          "op": "lt",
+          "threshold": 75.0,
+          "message": "Raise hips slightly so thighs stay parallel (~90 degrees)",
+          "severity": "info"
+        },
+        {
+          "id": "leaning_forward",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Keep your back pressed upright against the wall",
+          "severity": "warning"
+        }
+      ]
+    },
+    "crunch": {
+      "display_name": "Crunch",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "trunk_flexion",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.45
+      },
+      "secondary_angles": {
+        "knee_flexion": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 138.0,
+        "target_angle": 132.0,
+        "ideal_angle": 120.0,
+        "entry_hysteresis": 3.0,
+        "min_rom_delta": 4.0,
+        "min_rep_duration_sec": 0.35
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Curl shoulder blades higher off the floor toward pelvis",
+      "form_checks": []
+    },
+    "calf_raise": {
+      "display_name": "Calf Raise",
+      "mode": "rep_extension",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "ankle_plantarflexion",
+        "left": [25, 27, 31],
+        "right": [26, 28, 32],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_extension": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 135.0,
+        "target_angle": 150.0,
+        "ideal_angle": 160.0,
+        "entry_hysteresis": 5.0,
+        "min_rom_delta": 8.0,
+        "min_rep_duration_sec": 0.3
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Rise higher onto the balls of your feet",
+      "form_checks": [
+        {
+          "id": "bent_knees",
+          "metric": "secondary_knee_angle",
+          "op": "lt",
+          "threshold": 155.0,
+          "message": "Keep knees straight during standing calf raises",
+          "severity": "warning"
+        }
+      ]
+    },
+    "good_morning": {
+      "display_name": "Good Morning",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "hip_hinge",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {
+        "knee_flexion": {"left": [23, 25, 27], "right": [24, 26, 28]}
+      },
+      "thresholds": {
+        "start_angle": 158.0,
+        "target_angle": 95.0,
+        "ideal_angle": 80.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 22.0,
+        "min_rep_duration_sec": 0.5
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Hinge deeper at the hips with a flat back",
+      "form_checks": [
+        {
+          "id": "excessive_knee_bend",
+          "metric": "secondary_knee_angle",
+          "op": "lt",
+          "threshold": 130.0,
+          "message": "Keep knees only softly bent",
+          "severity": "warning"
+        }
+      ]
+    },
+    "high_knees": {
+      "display_name": "High Knees",
+      "mode": "rep_flexion",
+      "side_strategy": "bilateral_alternating",
+      "primary_angle": {
+        "name": "hip_flexion",
+        "left": [11, 23, 25],
+        "right": [12, 24, 26],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {},
+      "thresholds": {
+        "start_angle": 150.0,
+        "target_angle": 100.0,
+        "ideal_angle": 85.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.2
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Drive knees up to hip height",
+      "form_checks": [
+        {
+          "id": "torso_lean",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 25.0,
+          "message": "Stay tall and upright",
+          "severity": "info"
+        }
+      ]
+    },
+    "jumping_jack": {
+      "display_name": "Jumping Jack",
+      "mode": "rep_extension",
+      "side_strategy": "mean_visible",
+      "primary_angle": {
+        "name": "shoulder_abduction",
+        "left": [23, 11, 13],
+        "right": [24, 12, 14],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {},
+      "thresholds": {
+        "start_angle": 40.0,
+        "target_angle": 140.0,
+        "ideal_angle": 160.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 30.0,
+        "min_rep_duration_sec": 0.25
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Sweep arms fully overhead on each jump",
+      "form_checks": []
+    },
+    "overhead_tricep_extension": {
+      "display_name": "Overhead Tricep Extension",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "elbow_flexion",
+        "left": [11, 13, 15],
+        "right": [12, 14, 16],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {},
+      "thresholds": {
+        "start_angle": 138.0,
+        "target_angle": 90.0,
+        "ideal_angle": 75.0,
+        "entry_hysteresis": 10.0,
+        "min_rom_delta": 18.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Lower weight deeper behind head and extend fully overhead",
+      "form_checks": [
+        {
+          "id": "torso_sway",
+          "metric": "torso_vertical_deg",
+          "op": "gt",
+          "threshold": 22.0,
+          "message": "Keep core braced and torso upright",
+          "severity": "warning"
+        }
+      ]
+    },
+    "superman": {
+      "display_name": "Superman",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "back_extension",
+        "left": [11, 23, 27],
+        "right": [12, 24, 28],
+        "min_visibility": 0.45
+      },
+      "secondary_angles": {},
+      "thresholds": {
+        "start_angle": 168.0,
+        "target_angle": 145.0,
+        "ideal_angle": 135.0,
+        "entry_hysteresis": 6.0,
+        "min_rom_delta": 12.0,
+        "min_rep_duration_sec": 0.4
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Lift chest and legs higher together at the top",
+      "form_checks": []
+    },
+    "generic": {
+      "display_name": "Generic Exercise",
+      "mode": "rep_flexion",
+      "side_strategy": "best_visible",
+      "primary_angle": {
+        "name": "primary_joint",
+        "left": [23, 25, 27],
+        "right": [24, 26, 28],
+        "min_visibility": 0.5
+      },
+      "secondary_angles": {},
+      "thresholds": {
+        "start_angle": 160.0,
+        "target_angle": 95.0,
+        "ideal_angle": 85.0,
+        "entry_hysteresis": 12.0,
+        "min_rom_delta": 20.0,
+        "min_rep_duration_sec": 0.0
+      },
+      "smoothing_alpha": 0.35,
+      "incomplete_rep_cue": "Complete full range of motion",
+      "form_checks": []
+    }
+  }
+}

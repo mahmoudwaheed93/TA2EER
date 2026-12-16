@@ -1,0 +1,366 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-12-14T22:22:26Z",
+  "excluded_datasets": {
+    "data/raw/kaggle_college_injury/sports_injury_detection_dataset.csv": "Excluded from production injury risk model because after removing leaky Injury_Risk_Score, 5-fold CV accuracy on balanced binary Injury_Occurred is near random chance (0.557-0.580)."
+  },
+  "models": {
+    "injury_risk_model": {
+      "path": "models/injury_risk_model.joblib",
+      "task": "multiclass_classification",
+      "target": "Training_Risk_Level",
+      "classes": [
+        "High",
+        "Low",
+        "Moderate"
+      ],
+      "dataset": "data/raw/kaggle_athlete_sports/Longitudinal_Athlete_Sports_Performance_RL_Dataset.csv",
+      "cv_strategy": "GroupKFold(n_splits=5, group=Athlete_ID)",
+      "features": [
+        "Days_From_Start",
+        "Sport",
+        "Previous_Performance",
+        "Previous_Training_Load",
+        "Resting_Heart_Rate_bpm",
+        "Heart_Rate_Variability_ms",
+        "Oxygen_Saturation_pct",
+        "Body_Temperature_C",
+        "Sleep_Duration_hr",
+        "Sleep_Quality_Score",
+        "Rest_Duration_hr",
+        "Training_Load",
+        "Training_Frequency_per_Week",
+        "Fatigue_Score",
+        "Recovery_Score",
+        "Readiness_Score",
+        "Speed_Score",
+        "Strength_Score",
+        "Endurance_Score",
+        "Accuracy_Score",
+        "Completion_Time_sec",
+        "Current_Performance",
+        "Training_Action_ID",
+        "Training_Intensity_pct",
+        "Training_Duration_min",
+        "Training_Volume"
+      ],
+      "accessible_features": [
+        "Sport",
+        "Previous_Performance",
+        "Previous_Training_Load",
+        "Sleep_Duration_hr",
+        "Rest_Duration_hr",
+        "Training_Load",
+        "Training_Frequency_per_Week",
+        "Fatigue_Score",
+        "Readiness_Score"
+      ],
+      "thresholds": {
+        "full_tau_high": 0.25,
+        "accessible_tau_high": 0.25
+      },
+      "metrics": {
+        "full": {
+          "macro_f1": 0.7375,
+          "weighted_f1": 0.8386,
+          "balanced_accuracy": 0.7776,
+          "high_recall": 0.6549,
+          "low_recall": 0.8175,
+          "moderate_recall": 0.8603,
+          "high_precision": 0.4408,
+          "high_f1": 0.5269
+        },
+        "accessible": {
+          "macro_f1": 0.7196,
+          "weighted_f1": 0.8156,
+          "balanced_accuracy": 0.7625,
+          "high_recall": 0.6549,
+          "low_recall": 0.8088,
+          "moderate_recall": 0.8239,
+          "high_precision": 0.4306,
+          "high_f1": 0.5196
+        }
+      },
+      "imputation_defaults": {
+        "Days_From_Start": 39.0,
+        "Sport": "Basketball",
+        "Previous_Performance": 68.9256,
+        "Previous_Training_Load": 453.8639,
+        "Resting_Heart_Rate_bpm": 65.2936,
+        "Heart_Rate_Variability_ms": 61.9441,
+        "Oxygen_Saturation_pct": 97.162,
+        "Body_Temperature_C": 36.6983,
+        "Sleep_Duration_hr": 7.2021,
+        "Sleep_Quality_Score": 75.8824,
+        "Rest_Duration_hr": 17.8084,
+        "Training_Load": 453.4094,
+        "Training_Frequency_per_Week": 5.02,
+        "Fatigue_Score": 50.7938,
+        "Recovery_Score": 60.3227,
+        "Readiness_Score": 55.3922,
+        "Speed_Score": 50.6527,
+        "Strength_Score": 53.8045,
+        "Endurance_Score": 50.3964,
+        "Accuracy_Score": 46.5481,
+        "Completion_Time_sec": 83.1759,
+        "Current_Performance": 51.2111,
+        "Training_Action_ID": 2.0,
+        "Training_Intensity_pct": 57.2452,
+        "Training_Duration_min": 88.0659,
+        "Training_Volume": 49.988
+      }
+    },
+    "performance_predictor": {
+      "path": "models/performance_predictor.joblib",
+      "task": "regression",
+      "target": [
+        "Next_Performance",
+        "Next_Fatigue_Score"
+      ],
+      "dataset": "data/raw/kaggle_athlete_sports/Longitudinal_Athlete_Sports_Performance_RL_Dataset.csv",
+      "cv_strategy": "GroupKFold(n_splits=5, group=Athlete_ID)",
+      "features": [
+        "Days_From_Start",
+        "Sport",
+        "Previous_Performance",
+        "Previous_Training_Load",
+        "Resting_Heart_Rate_bpm",
+        "Heart_Rate_Variability_ms",
+        "Oxygen_Saturation_pct",
+        "Body_Temperature_C",
+        "Sleep_Duration_hr",
+        "Sleep_Quality_Score",
+        "Rest_Duration_hr",
+        "Training_Load",
+        "Training_Frequency_per_Week",
+        "Fatigue_Score",
+        "Recovery_Score",
+        "Readiness_Score",
+        "Speed_Score",
+        "Strength_Score",
+        "Endurance_Score",
+        "Accuracy_Score",
+        "Completion_Time_sec",
+        "Current_Performance",
+        "Training_Action_ID",
+        "Training_Intensity_pct",
+        "Training_Duration_min",
+        "Training_Volume"
+      ],
+      "accessible_features": [
+        "Sport",
+        "Previous_Performance",
+        "Previous_Training_Load",
+        "Sleep_Duration_hr",
+        "Rest_Duration_hr",
+        "Training_Load",
+        "Training_Frequency_per_Week",
+        "Fatigue_Score",
+        "Readiness_Score",
+        "Training_Action_ID",
+        "Training_Intensity_pct",
+        "Training_Duration_min"
+      ],
+      "metrics": {
+        "next_performance": {
+          "r2": 0.8361,
+          "mae": 2.4467
+        },
+        "next_fatigue": {
+          "r2": 0.8317,
+          "mae": 3.1706
+        },
+        "accessible_next_performance": {
+          "r2": 0.5343,
+          "mae": 4.1392
+        },
+        "accessible_next_fatigue": {
+          "r2": 0.832,
+          "mae": 3.1685
+        }
+      },
+      "imputation_defaults": {
+        "Days_From_Start": 39.0,
+        "Sport": "Basketball",
+        "Previous_Performance": 68.9256,
+        "Previous_Training_Load": 453.8639,
+        "Resting_Heart_Rate_bpm": 65.2936,
+        "Heart_Rate_Variability_ms": 61.9441,
+        "Oxygen_Saturation_pct": 97.162,
+        "Body_Temperature_C": 36.6983,
+        "Sleep_Duration_hr": 7.2021,
+        "Sleep_Quality_Score": 75.8824,
+        "Rest_Duration_hr": 17.8084,
+        "Training_Load": 453.4094,
+        "Training_Frequency_per_Week": 5.02,
+        "Fatigue_Score": 50.7938,
+        "Recovery_Score": 60.3227,
+        "Readiness_Score": 55.3922,
+        "Speed_Score": 50.6527,
+        "Strength_Score": 53.8045,
+        "Endurance_Score": 50.3964,
+        "Accuracy_Score": 46.5481,
+        "Completion_Time_sec": 83.1759,
+        "Current_Performance": 51.2111,
+        "Training_Action_ID": 2.0,
+        "Training_Intensity_pct": 57.2452,
+        "Training_Duration_min": 88.0659,
+        "Training_Volume": 49.988
+      }
+    },
+    "rl_training_policy": {
+      "path": "models/rl_training_policy.joblib",
+      "task": "contextual_t_learner_policy",
+      "target": "Multi_Objective_Reward (Training_Action_ID 0..4)",
+      "action_map": {
+        "0": "Recovery",
+        "1": "Endurance",
+        "2": "Strength",
+        "3": "Speed",
+        "4": "Mixed"
+      },
+      "dataset": "data/raw/kaggle_athlete_sports/Longitudinal_Athlete_Sports_Performance_RL_Dataset.csv",
+      "cv_strategy": "GroupKFold(n_splits=5, group=Athlete_ID)",
+      "features": [
+        "Sport",
+        "Previous_Performance",
+        "Previous_Training_Load",
+        "Resting_Heart_Rate_bpm",
+        "Heart_Rate_Variability_ms",
+        "Oxygen_Saturation_pct",
+        "Body_Temperature_C",
+        "Sleep_Duration_hr",
+        "Sleep_Quality_Score",
+        "Rest_Duration_hr",
+        "Training_Load",
+        "Training_Frequency_per_Week",
+        "Fatigue_Score",
+        "Recovery_Score",
+        "Readiness_Score"
+      ],
+      "metrics": {
+        "oof_matched_reward": 2.6115,
+        "oof_mismatched_reward": 2.286,
+        "oof_reward_lift": 0.3255,
+        "oof_best_action_counts": {
+          "0": 6948,
+          "1": 179,
+          "2": 118,
+          "3": 1924,
+          "4": 831
+        }
+      },
+      "imputation_defaults": {
+        "Sport": "Basketball",
+        "Previous_Performance": 68.9256,
+        "Previous_Training_Load": 453.8639,
+        "Resting_Heart_Rate_bpm": 65.2936,
+        "Heart_Rate_Variability_ms": 61.9441,
+        "Oxygen_Saturation_pct": 97.162,
+        "Body_Temperature_C": 36.6983,
+        "Sleep_Duration_hr": 7.2021,
+        "Sleep_Quality_Score": 75.8824,
+        "Rest_Duration_hr": 17.8084,
+        "Training_Load": 453.4094,
+        "Training_Frequency_per_Week": 5.02,
+        "Fatigue_Score": 50.7938,
+        "Recovery_Score": 60.3227,
+        "Readiness_Score": 55.3922
+      }
+    },
+    "gym_experience_model": {
+      "path": "models/gym_experience_model.joblib",
+      "task": "multiclass_classification",
+      "target": "Experience_Level",
+      "classes": [
+        1,
+        2,
+        3
+      ],
+      "tier_map": {
+        "1": "beginner",
+        "2": "intermediate",
+        "3": "advanced"
+      },
+      "dataset": "data/raw/kaggle_gym_members/gym_members_exercise_tracking.csv",
+      "cv_strategy": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+      "features": [
+        "Age",
+        "Gender",
+        "Weight (kg)",
+        "Height (m)",
+        "Max_BPM",
+        "Avg_BPM",
+        "Resting_BPM",
+        "Session_Duration (hours)",
+        "Workout_Type",
+        "Fat_Percentage",
+        "Water_Intake (liters)",
+        "Workout_Frequency (days/week)",
+        "BMI"
+      ],
+      "metrics": {
+        "accuracy": 0.8849,
+        "macro_f1": 0.9033,
+        "weighted_f1": 0.884,
+        "balanced_accuracy": 0.9025
+      },
+      "imputation_defaults": {
+        "Age": 40.0,
+        "Gender": "Male",
+        "Weight (kg)": 70.0,
+        "Height (m)": 1.71,
+        "Max_BPM": 180.0,
+        "Avg_BPM": 143.0,
+        "Resting_BPM": 62.0,
+        "Session_Duration (hours)": 1.26,
+        "Workout_Type": "Strength",
+        "Fat_Percentage": 26.2,
+        "Water_Intake (liters)": 2.6,
+        "Workout_Frequency (days/week)": 3.0,
+        "BMI": 24.16
+      }
+    },
+    "calories_burned_model": {
+      "path": "models/calories_burned_model.joblib",
+      "task": "regression",
+      "target": "Calories_Burned",
+      "dataset": "data/raw/kaggle_gym_members/gym_members_exercise_tracking.csv",
+      "cv_strategy": "KFold(n_splits=5, shuffle=True, random_state=42)",
+      "features": [
+        "Age",
+        "Gender",
+        "Weight (kg)",
+        "Height (m)",
+        "Max_BPM",
+        "Avg_BPM",
+        "Resting_BPM",
+        "Session_Duration (hours)",
+        "Workout_Type",
+        "Fat_Percentage",
+        "Water_Intake (liters)",
+        "Workout_Frequency (days/week)",
+        "BMI"
+      ],
+      "metrics": {
+        "r2": 0.9932,
+        "mae": 16.3751
+      },
+      "imputation_defaults": {
+        "Age": 40.0,
+        "Gender": "Male",
+        "Weight (kg)": 70.0,
+        "Height (m)": 1.71,
+        "Max_BPM": 180.0,
+        "Avg_BPM": 143.0,
+        "Resting_BPM": 62.0,
+        "Session_Duration (hours)": 1.26,
+        "Workout_Type": "Strength",
+        "Fat_Percentage": 26.2,
+        "Water_Intake (liters)": 2.6,
+        "Workout_Frequency (days/week)": 3.0,
+        "BMI": 24.16
+      }
+    }
+  }
+}

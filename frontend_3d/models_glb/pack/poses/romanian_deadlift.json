@@ -1,0 +1,319 @@
+{
+  "id": "romanian_deadlift",
+  "name": "Romanian Deadlift",
+  "equipment": "Barbell",
+  "difficulty": "Intermediate",
+  "prop": {
+    "type": "barbell"
+  },
+  "primary": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary": [
+    "Lower Back",
+    "Forearms"
+  ],
+  "steps": [
+    "Hold the bar at the hips, feet hip-width, soft knees.",
+    "Hinge at the hips, pushing them back as the bar slides down the thighs.",
+    "Keep a flat back; feel the stretch in the hamstrings.",
+    "Drive the hips forward to stand, squeezing the glutes."
+  ],
+  "fps": 30,
+  "duration": 3.2,
+  "keyframes": [
+    {
+      "t": 0.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.52,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.16,
+            -0.1
+          ]
+        },
+        "spine": {
+          "rot": [
+            42,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            22,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -38,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -12,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            15,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        }
+      }
+    },
+    {
+      "t": 0.62,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0.16,
+            -0.1
+          ]
+        },
+        "spine": {
+          "rot": [
+            42,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            22,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            -38,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            -12,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            15,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            -3,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        }
+      }
+    },
+    {
+      "t": 1.0,
+      "bones": {
+        "pelvis": {
+          "rot": [
+            0,
+            0,
+            0
+          ],
+          "loc": [
+            0,
+            0,
+            0
+          ]
+        },
+        "spine": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chest": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "thigh.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shin.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot.*": {
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "upper_arm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        },
+        "forearm.*": {
+          "aim_world": [
+            0.04,
+            -0.12,
+            -0.99
+          ]
+        }
+      }
+    }
+  ]
+}
